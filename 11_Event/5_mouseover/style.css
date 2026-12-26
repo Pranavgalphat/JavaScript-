@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: #222;
+}
+#mouse{
+    height: 400px;
+    width: 400px;
+    background-color: rgb(18, 91, 174);
+    margin: 20px;
+}

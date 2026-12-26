@@ -1,0 +1,19 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+color: aliceblue;
+background-color: #222;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    padding: 40px;
+    font-size: 40px;
+    font-weight: 600px;
+}
+.lt{
+    text-decoration: line-through;
+}

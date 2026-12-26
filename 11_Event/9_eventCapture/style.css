@@ -1,0 +1,32 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+color: aliceblue;
+background-color: #222;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+.a{
+    margin: 40px;
+ height: 600px;
+    width: 900px;
+    background-color: red;
+}
+.b{
+    height: 400px;
+    width: 700px;
+    background-color: rgb(48, 20, 205);
+}
+.c{
+    height: 300px;
+    width: 500px;
+    background-color: rgb(197, 223, 28);
+}
+button{
+    border-radius: 10px;
+    padding: 7px;
+    
+}
